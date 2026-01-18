@@ -1,0 +1,11 @@
+export { default as Navigation } from './Navigation';
+export { default as Hero } from './Hero';
+export { default as Problem } from './Problem';
+export { default as Solution } from './Solution';
+export { default as SocialProof } from './SocialProof';
+export { default as HowItWorks } from './HowItWorks';
+export { default as Pricing } from './Pricing';
+export { default as CTASection } from './CTASection';
+export { default as WaitlistForm } from './WaitlistForm';
+export { default as FAQ } from './FAQ';
+export { default as Footer } from './Footer';
